@@ -34,11 +34,10 @@ return {
             j_woke_boykisser = {
                 name = "Boykisser",
                 text = {
-                    "Gains {C:red}+#2#{} Mult if",
-                    "played hand contains {C:attention}at least 2{}",
-                    "{C:w_gender}Man{} cards.",
+                    "Gains {C:red}+#2#{} Mult if played hand",
+                    "contains {C:attention}at least 2{} {C:w_gender}Man{} cards.",
                     "(Currently giving {C:mult}+#1#{} Mult)",
-                    "{s:0.8}Resets if played hand is a {C:attention}Straight{}"
+                    "{s:0.8}Resets if played hand is a {C:attention,s:0.8}Straight{}"
                 }
             },
 
@@ -54,9 +53,10 @@ return {
             j_woke_uwu_self_insert = {
                 name = "Self-Insert",
                 text = {
-                    "This joker gains {X:mult,C:white}X#1#{} Mult",
-                    "for each {C:discard}Discard{} remaining at",
-                    "end of round.",
+                    "This joker gains {X:mult,C:white}X#2#{} Mult",
+                    "for each {C:discard}Discard{} remaining",
+                    "at the end of the round.",
+                    "{s:0.8}Currently giving {s:0.8,X:mult,C:white}X#1#{}",
                     "{s:0.8}Hey look it's Existence{}"
                 }
             }
@@ -99,7 +99,8 @@ return {
         collabs={},
         dictionary={
             k_wokelatro_flag_name = "Flags",
-            k_boykisser_trigger = "Mwah!"
+            k_boykisser_trigger = "Mwah!",
+            k_boykisser_reset = "NOO!"
         },
         high_scores={},
         labels={

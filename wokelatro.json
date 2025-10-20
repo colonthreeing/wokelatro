@@ -1,0 +1,15 @@
+{
+    "id": "wokelatro",
+    "name": "Wokelatro",
+    "author": ["colonthreeing"],
+    "description": "",
+    "prefix": "woke",
+    "main_file": "main.lua",
+    "priority": 0,
+    "badge_colour": "ac8fea",
+    "badge_text_colour": "FFFFFF",
+    "display_name": "Wokelatro",
+    "version": "0.1.0",
+    "dependencies": ["Steamodded (>=1.*)", "Lovely (>=0.6)"],
+    "conflicts": []
+}

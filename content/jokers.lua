@@ -1,21 +1,4 @@
 -- utils (should make into seperate file)
-local change_sprite_temp = function(card, position, orig_position)
-    G.E_MANAGER:add_event(Event({
-        func = function()
-            -- immediately change sprite
-            card.children.center:set_sprite_pos(position)
-
-            -- once done with current animation, change back
-            G.E_MANAGER:add_event(Event({
-                func = function()
-                    card.children.center:set_sprite_pos(orig_position or { x = 0, y = 0 })
-                    return true
-                end
-            }))
-            return true
-        end
-    }))
-end
 
 
 SMODS.Atlas {
@@ -30,6 +13,13 @@ SMODS.Atlas {
     path = "jokers.png",
     px = 71,
     py = 95,
+}
+
+SMODS.Atlas {
+    key = "jokers_sketch",
+    path = "why_warhammer_jokers.png",
+    px = 512,
+    py = 640,
 }
 
 -- Estradiol
@@ -83,7 +73,7 @@ SMODS.Joker {
     key = "testosterone",
     pools = { ["wokelatro_jokers"] = true },
     pos = { x = 0, y = 0 },
-    atlas = "joker_none",
+    atlas = "jokers_sketch",
     cost = 7,
     rarity = 3,
     unlocked = true,
@@ -119,6 +109,7 @@ SMODS.Joker {
     end,
 
     credits = {
+        art = "Why_Warhammer?",
         idea = "three_6666"
     }
 }
@@ -127,8 +118,8 @@ SMODS.Joker {
 SMODS.Joker {
     key = "genderfluid",
     pools = { ["wokelatro_jokers"] = true },
-    pos = { x = 0, y = 0 },
-    atlas = "joker_none",
+    pos = { x = 2, y = 0 },
+    atlas = "jokers_main",
     cost = 6,
     rarity = 3,
     unlocked = true,
@@ -161,13 +152,14 @@ SMODS.Joker {
     end,
 
     credits = {
-        idea = "Existence_UwU"
+        idea = "Existence_UwU",
+        art = "Existence_UwU"
     }
 }
 
 local function reset_genderfluid_gender()
     G.GAME.current_round.woke_genderfluid_gender =
-        pseudorandom_element(G.WOKE.genders, pseudoseed("woke_genderfluid"))
+        pseudorandom_element(WOKELATRO.genders, pseudoseed("woke_genderfluid"))
 end
 
 SMODS.Atlas {
@@ -200,7 +192,7 @@ SMODS.Joker {
             if context.scoring_name == "Straight" then
                 card.ability.extra.mult = 0
 
-                change_sprite_temp(card, { x = 2, y = 0 })
+                WOKELATRO.change_sprite_temp(card, { x = 2, y = 0 })
 
                 return {
                     message = localize("k_boykisser_reset"),
@@ -217,7 +209,7 @@ SMODS.Joker {
                 if count >= 2 then
                     card.ability.extra.mult = card.ability.extra.mult + card.ability.extra.mult_gain
 
-                    change_sprite_temp(card, { x = 1, y = 0 })
+                    WOKELATRO.change_sprite_temp(card, { x = 1, y = 0 })
 
                     return {
                         message = localize("k_boykisser_trigger"),

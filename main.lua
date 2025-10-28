@@ -1,7 +1,7 @@
 
 -- setup global table
 
-G.WOKE = {}
+WOKELATRO = {}
 
 
 
@@ -9,12 +9,20 @@ G.WOKE = {}
 
 local modules = {
     {
+        name = "utils",
+        file = "content/utils.lua"
+    },
+    {
         name = "stickers",
         file = "content/stickers.lua"
     },
     {
         name = "consumable types",
         file = "content/consumable/consumable_types.lua"
+    },
+    {
+        name = "flags",
+        file = "content/consumable/flags.lua"
     },
     {
         name = "jokers",

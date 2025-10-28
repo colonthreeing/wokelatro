@@ -1,5 +1,5 @@
 SMODS.ConsumableType {
-    key = 'Flag',
+    key = 'woke_Flag',
     primary_colour = HEX 'ffd1dc',
     secondary_colour = HEX 'a50b5e',
     -- loc_txt = {

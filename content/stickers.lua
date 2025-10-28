@@ -5,13 +5,13 @@ SMODS.Atlas({
 	py = 95,
 })
 
-G.WOKE.genders = {
+WOKELATRO.genders = {
     "enby",
     "woman",
     "man"
 }
 
-for k,v in ipairs(G.WOKE.genders) do
+for k,v in ipairs(WOKELATRO.genders) do
     SMODS.Sticker({
     	key = "st_" .. v,
     	atlas = "stickers",

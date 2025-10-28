@@ -106,7 +106,7 @@ return {
         labels={
             woke_st_enby = "Nonbinary",
             woke_st_woman = "Woman",
-            woke_st_man = "Man"
+            woke_st_man = "Man",
         },
         poker_hand_descriptions={},
         poker_hands={},
